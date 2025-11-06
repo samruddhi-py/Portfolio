@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: url('./assets/3.jpg') no-repeat center center/cover;
+    padding: 50px 5%;
+
+}
+
+.container {
+    position: relative;
+    height: 100%;
+    background: rgba(12, 100, 57, 0.6);
+    border-radius: 30px;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-left: 35px;
+    text-decoration: none;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 15px;
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s;
+}
+.navbar a:hover,
+.navbar a.active {
+    color: #ffdd57;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 50px;
+    padding: 50px 5% 0;
+    color: #fff;
+}
+
+.home-detail h1{
+    font-size: 55px;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+.home-detail h2{
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.home-detail p{
+    font-size: 20px;
+   margin: 10px 0 30px;
+}
+.home-detail .download-social{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.btn{
+    display: inline-block;
+    padding: 10px 30px;
+    background: #fff;
+    border: 2px solid #fff;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: .5s;
+}
+.btn:hover{
+    background: transparent;
+    color: #fff;
+    box-shadow: none;
+}
+.home-detail.social-icons{
+    margin-left: 20px;
+}
+.social-icons a{
+    color: #fff;
+    font-size: 25px;
+    transition: color 0.3s;
+    text-decoration: none;
+    display: inline-flex;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    margin: 0 8px;
+}
+
+.home-detail .social-icons a:hover{
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    color: black;
+    
+}   
+
+.home-img{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.home-img img{
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+    transition: transform 0.4s ease-in-out,box-shadow 0.4s ease-in-out;
+
+}
+
+.home-img img:hover{
+    transform: scale(1,0.5);
+    box-shadow: 0 0.35px rgba(255, 255, 255, 0.6);
+}
+
+
+
